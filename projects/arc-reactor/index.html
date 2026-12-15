@@ -10,10 +10,10 @@
 <main>
 <p class="navline"><a href="../../">← All projects</a></p>
 <header>
-<span class="cat">Electronics</span> <span class="badge paused">Paused · prototype tested</span>
+<span class="cat">Electronics</span> <span class="badge prog">In progress · CAD, not printed</span>
 <h1>Arc Reactor</h1>
 <p class="lead">An Iron Man-style chest light from two salvaged wheel LED rings, worn under a shirt on a chest strap.</p>
-<p class="muted">Tape-up prototype tested 22 Nov 2026, then parked to focus on CyberBoard</p>
+<p class="muted">Housing v2 designed in CAD on 12 Dec 2026. Not printed or fit-tested</p>
 <ul class="tags"><li>LED</li><li>3D printing</li><li>Wearable</li><li>PLA</li><li>Ender-3</li></ul>
 </header>
 <!-- Video: no footage yet. A teammate will add a blue-themed demo in this spot, using the same player as the other projects:
@@ -23,13 +23,12 @@
 <section class="glance">
 <div><h4>Problem</h4><p>I pulled two LED rings out of the hoverboard wheels and want a small arc reactor I can wear on my chest under a shirt.</p></div>
 <div><h4>Constraints</h4><ul>
-<li>Quick build: a 3D-printed housing, an on/off button, and a diffuser</li>
-<li>Mounts on a chest strap. The bracket is off the plate. The plate's prongs are ~8 mm tall</li>
-<li>Low profile under a shirt, but the housing has to clear or cover the buckle</li>
-<li>The resistors ran warm at 18 V, so the housing needs vents or a standoff from the chest</li>
-<li>Ender-3, about 220 × 220 mm, PLA</li>
+<li>Printed housing and a diffuser. Ender-3, about 220 × 220 mm, PLA</li>
+<li>Chest strap. The plate face is 54 × 46 mm, with two risers and a centre bar</li>
+<li>Low under a shirt. The buckle stands about 12 mm proud of the plate, so the housing has to stand proud of it</li>
+<li>The resistors ran warm at 18 V, so the body needs vents</li>
 </ul></div>
-<div><h4>Key result</h4><p>A tape-up with no printed parts lights, and it looks good worn. The buckle sticks out farther than the light, and the ring reads semi-square with dotty LEDs. Parked 22 Nov 2026. CAD has not started.</p></div>
+<div><h4>Key result</h4><p>Housing v2 is in CAD and not printed: a 70 mm round body, 16.5 mm tall, about 4.5 mm above the 12 mm buckle. Estimated print weight about 23–28 g, not weighed.</p></div>
 </section>
 <h2>Measured parameters</h2>
 <div class="tw"><table>
@@ -38,10 +37,12 @@
 <tr><td>Ring ID</td><td>~46 mm</td><td>Measured</td></tr>
 <tr><td>Band</td><td>~6.6 mm</td><td>Measured</td></tr>
 <tr><td>Ring thickness with LEDs</td><td>Pending</td><td>Not measured</td></tr>
-<tr><td>Supply</td><td>12 V batteries. The one on hand is an A23, 28 × 10 mm</td><td>Size measured. Runtime not tested</td></tr>
+<tr><td>Supply</td><td>12 V A23, 28 mm long × 10 mm diameter</td><td>Size measured. Runtime not tested</td></tr>
 <tr><td>A23 capacity</td><td>~50 mAh class, so runtime will be short</td><td>Estimated. Confirm by test</td></tr>
-<tr><td>Strap prongs</td><td>~8 mm tall, ~37 × 25 mm footprint</td><td>Measured</td></tr>
-<tr><td>Strap plate overall</td><td>Pending</td><td>Not measured</td></tr>
+<tr><td>Strap plate face</td><td>54 × 46 mm</td><td>Measured</td></tr>
+<tr><td>Risers</td><td>Two, each 7 × 25 × 5 mm tall</td><td>Measured</td></tr>
+<tr><td>Centre bar</td><td>4 × 34 × 2.5 mm tall. About 8 mm from each riser</td><td>Measured. Gaps are rough</td></tr>
+<tr><td>Buckle</td><td>About 12 mm proud of the plate face</td><td>Measured</td></tr>
 <tr><td>LEDs per ring</td><td>9</td><td>Counted</td></tr>
 <tr><td>Series resistors</td><td>3 × 100 ohm</td><td>Marking read (101)</td></tr>
 </table></div>
@@ -51,36 +52,46 @@
 <tr><td>One 9 V battery</td><td>No light, both rings</td></tr>
 <tr><td>18 V, brief tap</td><td>Both rings light</td></tr>
 <tr><td>12 V batteries</td><td>Work perfectly</td></tr>
-<tr><td>Tape-up prototype</td><td>Lights, and looks good worn. Battery and ring taped to the strap plate. No printed parts</td></tr>
-<tr><td>Worn shape</td><td>The ring reads semi-square, and the LEDs show as dots</td></tr>
-<tr><td>Buckle</td><td>Sticks out farther than the light</td></tr>
+<tr><td>Tape-up prototype</td><td>Lights, and looks good worn. Ring and A23 taped to the plate. No printed parts. The ring reads semi-square, and the LEDs show as dots</td></tr>
+<tr><td>Buckle</td><td>Sticks out farther than the taped light. Later measured at about 12 mm proud of the plate</td></tr>
+<tr><td>Housing v2</td><td>Designed in CAD. Not printed or fit-tested</td></tr>
 </table></div>
 <h2>Failure and fix</h2>
 <p>A single 9 V battery left both rings dark, and diode mode on my meter read OL both ways. They had already worked on the hoverboard, so I worried the soldering heat from pulling them off had killed them. That meter can false-fail these LEDs, and 9 V is at or below the string voltage. A 9 V battery also sags under load. Two 9 V batteries in series, tapped for 1–2 seconds at 18 V, lit both rings. I do not leave them on 18 V: the 100 ohm resistors run warm. They now run on 12 V batteries.</p>
-<p>The tape-up found the next problems. The chest-strap buckle sticks out farther than the light. Worn, the ring reads semi-square, and the nine LEDs show as separate dots. The housing has to hold the ring in a true circle, add a diffuser, and stand proud of the buckle or cover it. None of that is built.</p>
+<p>The tape-up lights and looks good worn. It also set the housing job: hold the ring in a true circle, add a diffuser, and stand proud of the buckle. Housing v2 is that design, in CAD only.</p>
+<p class="note">v1 had a bottom button lug. I dropped the button on 12 Dec 2026 because I don't have one yet, so v2 has no lug. The light is turned off by removing the A23 through the pop-out centre cover.</p>
 <h2>Decisions</h2>
 <div class="tw"><table>
 <tr><th>Decision</th><th>Choice</th><th>Tradeoff</th></tr>
-<tr><td>Chest mount</td><td>Flat, slightly textured glue pad. The strap's back plate is hot-glued to it</td><td>The bracket is already off, so a printed 2-prong has nothing to mate with. The joint is not meant to come apart often</td></tr>
-<tr><td>Supply</td><td>12 V batteries. An A23 (28 × 10 mm) fits between two risers on the strap plate</td><td>9 V is too low. 18 V is a bulky bench workaround, and the resistors run warm. Capacity is small, so runtime is still unproven</td></tr>
-<tr><td>Diffuser</td><td>Required on the front of the housing</td><td>The worn prototype shows the LEDs as dots. Material is still open: a translucent printed layer, or frosted acrylic</td></tr>
-<tr><td>Housing</td><td>Not designed yet. It must hold a true circle, diffuse the LEDs, and clear or cover the buckle</td><td>The tape-up looks good and is not the shape I will print. CAD has not started</td></tr>
+<tr><td>Chest mount</td><td>Keyed pockets on the back match the two risers and the centre bar</td><td>A flat glue pad would not locate on those features. Not fit-tested on the plate</td></tr>
+<tr><td>Supply</td><td>12 V A23, 28 × 10 mm, in a cradle under the centre cover</td><td>9 V is too low. 18 V is a brief bench tap, and the resistors run warm. Runtime is still untested</td></tr>
+<tr><td>Diffuser</td><td>Snap-in translucent diffuser on the front</td><td>The worn prototype shows the LEDs as dots. The fit is not tested</td></tr>
+<tr><td>On/off</td><td>No button. The A23 comes out through the pop-out centre cover, which has a fingernail pry dish</td><td>While the light is off, the battery is out of the housing</td></tr>
+<tr><td>Housing</td><td>v2: clean 70 mm round body, 16.5 mm tall, with 8 vents</td><td>About 4.5 mm proud of the 12 mm buckle, on the CAD model. Estimated print weight about 23–28 g, not weighed. Not printed</td></tr>
 </table></div>
 <h2>Visuals</h2>
+<p class="note">Housing v2, 12 Dec 2026. CAD renders, not photos. Nothing in these views is printed.</p>
 <div class="media">
-<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-plate-lit_photo_v1.jpg" alt="Tape-up prototype in hand. The LED ring is lit blue on the chest-strap plate, with the 12 V battery taped between the plate risers" loading="lazy"><figcaption>Tape-up in hand. The ring is lit on the strap plate, and the 12 V A23 battery sits between the risers. No printed parts.</figcaption></figure>
-<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-worn-mirror_photo_v1.jpg" alt="Mirror shot of the prototype worn under a black shirt, the ring glowing through the fabric" loading="lazy"><figcaption>Worn under a shirt. The ring glows through the fabric as separate points of light.</figcaption></figure>
-<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-worn-closeup_photo_v1.jpg" alt="Close-up of the worn prototype, nine LEDs showing as distinct dots" loading="lazy"><figcaption>Close-up worn. The 9 LEDs read as dots and the ring looks slightly square, so the housing needs a diffuser.</figcaption></figure>
-<figure><img src="../../assets/arc-reactor/2026-11-22_buckle-protrusion_photo_v1.jpg" alt="The chest-strap buckle under the shirt, sticking out farther than the light" loading="lazy"><figcaption>The strap buckle sticks out farther than the light itself. The housing has to clear or cover it.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-12-12_arc-reactor-housing-iso_render_v2.jpg" alt="CAD render of housing v2: a round body on the strap plate, seen through a translucent diffuser, with the A23 battery in the centre and no button lug" loading="lazy"><figcaption>Assembled on the plate model. Clean 70 mm round body, no button lug, seen through the translucent diffuser. The fingernail scoop is at the top of the cover seam. CAD render, not a photo.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-12-12_arc-reactor-housing-exploded_render_v2.jpg" alt="CAD render, exploded view of housing v2: plate, round body, A23 battery, LED ring, diffuser ring, and centre cover" loading="lazy"><figcaption>Exploded: plate model, body, A23, LED ring, diffuser ring, and the centre cover. The A23 comes out by popping that cover. CAD render, not a photo.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-12-12_arc-reactor-housing-back-pockets_render_v2.jpg" alt="CAD render of the housing back, with three keyed pockets, beside the plate model and its two risers and centre bar" loading="lazy"><figcaption>Back of the body next to the plate model. Orange marks the plate's raised features. Three keyed pockets match the two risers and the centre bar. CAD render, not a photo.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-12-12_arc-reactor-housing-section_render_v2.png" alt="CAD section through housing v2, with the A23 under the cover and the 16.5 mm front against the 12 mm buckle line" loading="lazy"><figcaption>Section through the centre. The A23 sits in its cradle under the cover, and the 16.5 mm front is drawn against the 12 mm buckle line. CAD render, not a photo.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-12-12_arc-reactor-housing-footprint_render_v2.png" alt="CAD footprint of the 70 mm round housing on the 54 by 46 mm plate, with no button lug" loading="lazy"><figcaption>Front view of the 70 mm body on the 54 × 46 mm plate. No lug. Buckle clearance beside the plate is still open. CAD render, not a photo.</figcaption></figure>
 </div>
-<figure><img src="../../assets/arc-reactor/2026-11-22_measurements_sketch_v1.jpg" alt="Hand-measured sheet: LED ring 60 mm outside, about 46 mm inside, about 6.6 mm band; strap prongs about 8 mm tall over 37 by 25 mm; 12 V battery 28 by 10 mm" style="width:100%;height:auto;max-height:none;object-fit:contain" loading="lazy"><figcaption>First measurements, 22 Nov 2026. Ring 60 mm OD, ~46 mm ID, ~6.6 mm band. Strap prongs ~8 mm tall over ~37 × 25 mm. 12 V battery 28 mm long × 10 mm diameter.</figcaption></figure>
+<p class="note">Tape-up prototype, 22 Nov 2026. Electrical tape, no printed parts.</p>
+<div class="media">
+<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-plate-lit_photo_v1.jpg" alt="Tape-up prototype in hand. The LED ring is lit blue on the chest-strap plate, with the 12 V battery taped between the plate risers" loading="lazy"><figcaption>Tape-up in hand. The ring is lit on the strap plate, and the A23 sits between the risers.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-worn-mirror_photo_v1.jpg" alt="Mirror shot of the prototype worn under a black shirt, the ring glowing through the fabric" loading="lazy"><figcaption>Worn under a shirt. The ring glows through the fabric as separate points of light.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-11-22_prototype-worn-closeup_photo_v1.jpg" alt="Close-up of the worn prototype, nine LEDs showing as distinct dots and the ring looking slightly square" loading="lazy"><figcaption>Close-up worn. The 9 LEDs read as dots, and the ring looks slightly square.</figcaption></figure>
+<figure><img src="../../assets/arc-reactor/2026-11-22_buckle-protrusion_photo_v1.jpg" alt="The chest-strap buckle under the shirt, sticking out farther than the taped light" loading="lazy"><figcaption>The buckle sticks out farther than the taped light.</figcaption></figure>
+</div>
+<figure><img src="../../assets/arc-reactor/2026-11-22_measurements_sketch_v1.jpg" alt="Hand-measured sheet from 22 Nov 2026: LED ring 60 mm outside, about 46 mm inside, about 6.6 mm band, and a 12 V battery 28 by 10 mm" style="width:100%;height:auto;max-height:none;object-fit:contain" loading="lazy"><figcaption>First measurements, 22 Nov 2026. Ring 60 mm OD, ~46 mm ID, ~6.6 mm band. 12 V battery 28 mm long × 10 mm diameter. The plate face was measured again on 12 Dec 2026: 54 × 46 mm, with the risers and centre bar in the table above.</figcaption></figure>
 <figure><img src="../../assets/arc-reactor/2026-11-18_led-ring-18v-test_diagram_v1.png" alt="Diagram of two 9 V batteries wired in series to an LED ring for a one to two second 18 V tap" style="width:100%;height:auto;max-height:none;object-fit:contain" loading="lazy"><figcaption>18 V bench wiring: battery A+ tied to battery B−, free terminals to the ring +/−, tap 1–2 seconds only. This is the hookup that lit the rings after one 9 V battery left them dark.</figcaption></figure>
 <h2>Next steps</h2>
-<p class="note">Parked 22 Nov 2026 so CyberBoard comes first. CAD has not started.</p>
+<p class="note">Active. Housing v2 is in CAD. Nothing is printed or fit-tested.</p>
 <ul>
-<li>Still to measure: ring thickness with the LEDs, and the strap plate's overall length, width, and thickness</li>
-<li>Choose one ring or both, the button, and the diffuser material</li>
-<li>Housing: hold the ring in a true circle, add a diffuser, and clear or cover the buckle</li>
+<li>Still open: buckle clearance, ring thickness with the LEDs, and cover fit</li>
+<li>Print the body and test-fit the pockets on the plate</li>
 <li>Confirm how long an A23 actually runs</li>
 </ul>
 </main>
