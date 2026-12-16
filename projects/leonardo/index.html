@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leonardo · Daniel Klabunde</title>
+<link rel="stylesheet" href="../../style.css?v=20261123">
+</head>
+<body class="cat-software">
+<main>
+<p class="navline"><a href="../../">← All projects</a></p>
+<header>
+<span class="cat">Software</span> <span class="badge prog">In progress</span>
+<h1>Leonardo</h1>
+<p class="lead">A free, open-source video editor for Omarchy Linux, built in Rust on ArtCraft's FilmCraft. It's an alternative to DaVinci Resolve, made so creators can edit and grade on Linux.</p>
+<p class="muted">I direct the project and design · 27 Nov 2026 – present</p>
+<ul class="tags"><li>Rust</li><li>Video editing</li><li>Color grading</li><li>Audio</li><li>Omarchy</li><li>Open source</li></ul>
+</header>
+<figure class="demo"><img src="../../assets/leonardo/edit-page.jpg" alt="Leonardo Edit page with the media pool, program monitor, properties panel and timeline" style="max-height:none"><figcaption>Edit page: media pool, program monitor with scrub bar, and the timeline.</figcaption></figure>
+<section class="glance">
+<div><h4>Why</h4><p>When I moved my main computer to Omarchy, I kept a MacBook only because there was no Linux build of my professional editor I could use. Leonardo is meant to remove that last reason.</p></div>
+<div><h4>Approach</h4><p>Built on FilmCraft rather than from scratch. Strictly clean-room: public docs and tutorials only, and neutral names in the UI and code.</p></div>
+<div><h4>Status</h4><p>In progress, not released. The audio page is done and the node-based color page is being polished. Source private until release.</p></div>
+</section>
+<h2>Key features</h2>
+<ul>
+<li><strong>Two layouts:</strong> a launch screen picks FilmCraft's panel layout or Leonardo's page layout, which uses an orange accent and a film-strip logo.</li>
+<li><strong>Timeline editing:</strong> a clip thumbnail strip and a scrub bar in the monitor.</li>
+<li><strong>Audio page (done):</strong> mixing and fade curves.</li>
+<li><strong>Color page (in progress):</strong> node-based grading. The plan adds GPU grading, a default corrector node, saved grades, a gallery and a track mini-timeline.</li>
+</ul>
+<h2>How it's built</h2>
+<p>I direct the design and have AI agents write the plans and code. My "FOSSifying" method: have an agent watch in-depth tutorials of the software being matched and plan for every single feature. On the color page, that found about ten tools I had forgotten.</p>
+<p>Planned next: performance work (built-in proxies, hardware decode and caching) and an MCP server so AI agents can cut, grade and export.</p>
+<h2>Visuals</h2>
+<div class="media">
+<figure><img src="../../assets/leonardo/layout-chooser.jpg" alt="Launch screen with a choice between the FilmCraft and Leonardo layouts" loading="lazy"><figcaption>Launch screen: FilmCraft panels or Leonardo pages.</figcaption></figure>
+<figure><img src="../../assets/leonardo/color-page.jpg" alt="Leonardo color page with color wheels, a node graph and video scopes" loading="lazy"><figcaption>Color page (in progress): color wheels, node graph and scopes.</figcaption></figure>
+<figure><img src="../../assets/leonardo/audio-page.jpg" alt="Leonardo audio page with an effects list, timeline, mixer and equalizer" loading="lazy"><figcaption>Audio page: timeline, mixer and equalizer.</figcaption></figure>
+</div>
+</main>
+<footer><span class="who">Daniel Klabunde</span><span class="sep"> · </span><a href="mailto:danielj.klabunde@proton.me">danielj.klabunde@proton.me</a><span class="sep"> · </span><a href="https://github.com/Pillartheman1">GitHub</a></footer>
+</body>
+</html>
